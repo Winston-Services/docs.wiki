@@ -1,3 +1,11 @@
+** Pride Role **
+Are you apart of the Discord community? You can now use the `$store buy pridesupporter` to show your support for pride in our community and around the world. The role is only 100 Winston Tokens and is a limited time role. Join us in Discord and help us celebrate pride with in our own communities around the globe.
+
+June 2, 2023
+
+@dreamingrainbow -Caretaker-
+
+---
 ** Happy Pride Month**
 
 Show your Pride! Make a post on twitter, with a Picture of you holding a Rainbow Flag, and tell the world why you support pride. 
