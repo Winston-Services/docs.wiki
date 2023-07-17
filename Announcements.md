@@ -16,7 +16,7 @@ Where : [Discord](https://discord.gg/rQT8yCFc?event=1130331402139869255)
 *Rules*
 
 Users will have the opportunity to fish using Winston's fish slash command. Each user will have 3 tries to get the highest score.
-The users with the highest score will win.
+The users with the highest score will win. Users may purchase extra chances for 100 Rickle per chance.
 
 There can be 1 Champion, 1 Second Place, and 1 Runner Up.
 
@@ -31,7 +31,12 @@ There can be 1 Champion, 1 Second Place, and 1 Runner Up.
      Crab .02 Point(s)
      Shrimp .01 Point(s)
 
-Prizes To Be Announced!
+Prizes --To Be Announced!--
+> Champion $15 in Crypto
+> Second Place $7.5 in Crypto
+> Runner Up $2.5 in Crypto
+
+A total of $25USD in Crypto will be given away.
 
 ** Announcement **
 
